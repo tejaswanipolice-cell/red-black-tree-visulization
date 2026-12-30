@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Black Tree Visualization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Red-Black Tree Visualization</h1>
+        <p class="subtitle">
+            Interactive Data Structure Visualization
+        </p>
+
+        <div class="controls">
+            <input
+                type="number"
+                id="nodeValue"
+                placeholder="Enter a number"
+            >
+
+            <button onclick="insertNode()">Insert</button>
+            <button onclick="deleteNode()">Delete</button>
+            <button onclick="resetTree()">Reset</button>
+        </div>
+
+        <div class="legend">
+            <span><i class="red"></i> Red Node</span>
+            <span><i class="black"></i> Black Node</span>
+        </div>
+
+        <div class="tree-container" id="tree">
+            <p class="empty">Tree is empty. Insert a node!</p>
+        </div>
+
+        <div class="output">
+            <h3>Tree Information</h3>
+            <p id="message">Welcome! Insert a value to begin.</p>
+            <p id="traversal">Inorder Traversal: -</p>
+            <p id="properties">Tree Properties: -</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
